@@ -11,17 +11,17 @@
 
 Para efeitos de demonstração iremos assumir que o grupo é o 99: devem substituir o número pelo número correspondente (01 ou 02 ou 03 ...).
 
-* 1. Abrir o terminal
-* 2. Mudar de directoria/pasta até ao local onde pretendem descarregar o repositório (comando `cd` seguido da directoria/pasta correspondente)
-* 3. Tipicamente, o comando `pwd` ou `dir` permite confirmar em que directoria/pasta se encontram
-* 4. `git clone https://github.com/pa2526/grupo99.git` 
-* 4a. Devem inserir o vosso utilizador e password (nota de utilização avançada: alternativamente podem gerar um par de chaves; inserir a pública aqui: https://github.com/settings/keys e fazer clone via ssh ao invés de https)
+* Abrir o terminal
+* Mudar de directoria/pasta até ao local onde pretendem descarregar o repositório (comando `cd` seguido da directoria/pasta correspondente)
+* Tipicamente, o comando `pwd` ou `dir` permite confirmar em que directoria/pasta se encontram
+* `git clone https://github.com/pa2526/grupo99.git` 
+* Devem inserir o vosso utilizador e password (nota de utilização avançada: alternativamente podem gerar um par de chaves; inserir a pública aqui: https://github.com/settings/keys e fazer clone via ssh ao invés de https)
 
-## Passo 3: confirmar a pasta obtida
+## Passo 3: confirmar a directoria obtida
 
-* 1. Através do navegador de ficheiros "gráfico", visitar a pasta correspondente (que deverá ter o nome `grupo99`) 
-* 2. Deverá conter um ficheiro README.md com algum conteúdo
-* 3. Deverá também conter uma directoria/pasta com o nome `src` --- é nesta directoria que devem colocar o código (`src`)
+* Através do navegador de ficheiros "gráfico", visitar a pasta correspondente (que deverá ter o nome `grupo99`) 
+* Deverá conter um ficheiro README.md com algum conteúdo
+* Deverá também conter uma directoria/pasta com o nome `src` --- é nesta directoria que devem colocar o código (`src`)
 
 ## Passo 4: colocar os ficheiros na pasta correspondente
 
@@ -90,7 +90,7 @@ O comando correspondente será o seguinte:
 git commit -m "Ficheiro README.md modificado; Adicionado ficheiro todo.py"
 ```
 
-Uma situação muito comum que ocorre quando se realiza o primeiro commit, é o seguinte:
+Uma situação muito comum que ocorre quando se realiza o primeiro commit, é a seguinte:
 ```
 Author identity unknown
 
@@ -113,7 +113,7 @@ git config user.name "Nome"
 git config user.email "email@dominio.pt"
 ```
 
-Naturalmente, deverá substituir "Nome" pelo nome que será visível no commit, e "email@dominio.pt" pelo email associado ao utilizador do GitHub correspondente. Após indicar ao `git` qual o nome e email, devemos tentar realizar o commit outra vez (repetindo o comando anterior):
+Naturalmente, deverá substituir `"Nome"` pelo nome que será visível no commit, e `"email@dominio.pt"` pelo email associado ao utilizador do GitHub correspondente. Após indicar ao `git` qual o nome e email, devemos tentar realizar o commit outra vez (repetindo o comando anterior):
 
 ```
 git commit -m "Ficheiro README.md modificado; Adicionado ficheiro todo.py"
@@ -146,7 +146,7 @@ Date:   Mon Jan 12 15:13:27 2026 +0000
     template
 ```
 
-O resultado de executar o comando `git log` indica-nos que existe 2 estados gravados: o commit com a hash começada por `3fb7` e o commit com a hash começada por `64f5` (nota avançada: pesquisar sobre o comando `git checkout` para entender como "navegar" entre estados).
+O resultado de executar o comando `git log` indica-nos que existem 2 estados gravados: o commit com o hash começado por `3fb7` e o commit com o hash começado por `64f5` (nota avançada: pesquisar sobre o comando `git checkout` para entender como "navegar" entre estados).
 
 Mas voltando ao ponto principal: realizar um push, executando o comando `git push`, para que as modificações sejam publicadas no GitHub.
 
